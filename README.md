@@ -181,7 +181,7 @@ Step  31  ✓  interact {"target": "blue_door"}
          Used the blue blue_key to unlock and open the blue blue_door!
 
 ══════════════════════════════════════════════════════════════════════
-  🎉 Goal achieved! You opened the treasure chest!
+ Goal achieved! You opened the treasure chest!
   Completed in 47 steps.
 ══════════════════════════════════════════════════════════════════════
 ```
